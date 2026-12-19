@@ -81,6 +81,8 @@ $CODEX_HOME/skills/openclash-adguard-optimizer
 
 ## 仓库内容
 
+- [Per-device source-IP routing](references/per-device-source-routing.md)
+
 - `SKILL.md`：Codex 使用说明和安全边界
 - `references/architecture.md`：DNS/分流拓扑与不变量
 - `references/runbook.md`：备份、候选、校验、应用和回滚流程
